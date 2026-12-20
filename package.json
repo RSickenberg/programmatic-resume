@@ -9,17 +9,17 @@
   },
   "devDependencies": {
     "@types/bun": "latest",
-    "dotenv-cli": "^11.0.0",
+    "dotenv-cli": "^11.1.0",
     "release-it": "latest"
   },
   "dependencies": {
-    "@jsonresume/core": "^0.3.2",
+    "@jsonresume/core": "^0.4.4",
     "jsonresume-theme-developer-ats": "file:theme/jsonresume-theme-developer-ats",
-    "playwright": "^1.64.1",
+    "playwright": "^1.66.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "resuml": "^3.2.0",
-    "styled-components": "^6.6.0"
+    "styled-components": "^6.7.0"
   },
   "version": "1.4.2"
 }
