@@ -1,0 +1,170 @@
+{
+    "$schema": "https:\/\/jsonresume.org\/schema\/schema.json",
+    "basics": {
+        "name": "Romain Sickenberg",
+        "label": "Application Administrator & Integrator",
+        "email": "r.sickenberg@gmail.com",
+        "summary": "Software Engineer with **5+ years** of professional experience deploying, maintaining and upgrading business applications, working with business teams.\n\nUser rights and access management in **Active Directory**, **SharePoint** use (API calls, page management), **Microsoft 365** tooling setup, technical documentation in **Easyvista** and the **CMDB**, on **Linux** and **Docker** environments.\n\nWork authorization: Swiss Citizen. Available now.",
+        "location": {
+            "address": "Chemin de la creuse 6",
+            "postalCode": "1027",
+            "city": "Lonay",
+            "countryCode": "CH",
+            "region": "VD"
+        },
+        "profiles": [
+            {
+                "network": "github",
+                "username": "rsickenberg",
+                "url": "https:\/\/github.com\/rsickenberg"
+            },
+            {
+                "network": "linkedin",
+                "username": "a320rsck",
+                "url": "https:\/\/linkedin.com\/in\/a320rsck"
+            }
+        ]
+    },
+    "work": [
+        {
+            "name": "Academic Work SA",
+            "position": "Full-Stack Software Developer",
+            "location": "Lausanne",
+            "url": "https:\/\/www.academicwork.ch\/",
+            "startDate": "2024-03-01",
+            "endDate": "2025-12-31",
+            "summary": "IT Consulting for diverse clients via Academic Work.",
+            "highlights": [
+                "Used **SharePoint** (API calls, page management) and managed user rights and access in **Active Directory**.",
+                "Inventoried every business application in the SiL information system for project Atlas, and identified the key points to monitor.",
+                "Built test scenarios with business teams and authored the technical documentation directly in **Easyvista** and the **CMDB**.",
+                "Designed a decoupled backend\/frontend architecture for SIL Lausanne, delivering the **Docker** base platform that now underpins most of their in-house solutions (**Python**, **Django**, **Vue**, **React**)."
+            ]
+        },
+        {
+            "name": "Antistatique SA",
+            "position": "Backend Software Engineer",
+            "location": "Lausanne",
+            "url": "https:\/\/antistatique.net\/",
+            "startDate": "2021-10-04",
+            "endDate": "2023-02-12",
+            "summary": "From Junior to mid-level Software Engineer & highest skill jump!",
+            "highlights": [
+                "Deployed and maintained applications on **Linux** servers with **Docker** and **GitHub Actions**, following structured release and rollback processes.",
+                "Owned technical delivery and led code reviews across small to medium-sized projects, including an **AWS**-hosted client platform, raising maintainability and development standards for the team.",
+                "Delivered and maintained six CMS builds - five **Drupal**, one **WordPress**."
+            ]
+        },
+        {
+            "name": "Ilem Group",
+            "position": "Junior Backend Software Engineer",
+            "location": "Geneva & Ecublens",
+            "url": "https:\/\/new.ilemgroup.com\/",
+            "startDate": "2021-02-01",
+            "endDate": "2021-10-31",
+            "summary": "IT Consulting to an external client named Berdoz Vision & Audition.",
+            "highlights": [
+                "Secured and migrated a business-critical ERP serving **20 retail stores** to a newer **PHP** version, then co-built its **Laravel** replacement.",
+                "Configured a fleet of **44 iPads** and set up CI servers running **Codeception** and **Cypress** test suites.",
+                "Automated testing, monitoring and deployment with internal tooling, adding **Sentry** for error tracking."
+            ]
+        },
+        {
+            "name": "Liip AG",
+            "position": "Apprentice Software Engineer",
+            "location": "Lausanne",
+            "url": "https:\/\/www.liip.ch",
+            "startDate": "2016-06-01",
+            "endDate": "2020-06-30",
+            "highlights": [
+                "Developed and extended internal web applications in **PHP** and **JavaScript**.",
+                "Shipped features in an **Agile** team with **Git** and **Scrum**."
+            ]
+        },
+        {
+            "name": "",
+            "position": "Personal Breaks & Side Activities",
+            "highlights": [
+                "Security agent at Securitas AG - part-time, event sector ||07.2023 - 03.2024",
+                "Planned career break - solo world travel and personal development ||02.2023 - 06.2023",
+                "Swiss Armed Forces - mandatory military service ||07.2020 - 11.2020"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Swiss Confederation | EPSIC @ Lausanne & CFPT @ Geneva",
+            "url": "https:\/\/www.bit.admin.ch\/fr\/informaticienne-cfc-developpement-applications",
+            "area": "Federal VET Diploma in Information Technology (CFC)",
+            "startDate": "2016-08-01",
+            "endDate": "2020-07-01",
+            "courses": [
+                "Installing, configuring and administering an operating system",
+                "Activating server services",
+                "Coding, compression and encryption systems",
+                "Application security",
+                "Instructing users on the proper use of IT resources",
+                "Scripting and procedure automation"
+            ]
+        }
+    ],
+    "skills": [
+        {
+            "name": "Administration & Microsoft tools",
+            "level": "Intermediate",
+            "keywords": [
+                "Active Directory",
+                "Microsoft 365",
+                "SharePoint"
+            ]
+        },
+        {
+            "name": "Tools",
+            "level": "Advanced",
+            "keywords": [
+                "Jira",
+                "Confluence",
+                "Easyvista",
+                "CMDB (Configuration Management Database)",
+                "Git",
+                "GitLab"
+            ]
+        },
+        {
+            "name": "Cloud & DevOps",
+            "level": "Advanced",
+            "keywords": [
+                "Linux",
+                "Docker",
+                "GitHub Actions",
+                "CI\/CD",
+                "AWS"
+            ]
+        },
+        {
+            "name": "Backend",
+            "level": "Expert",
+            "keywords": [
+                "PHP",
+                "Symfony",
+                "Laravel",
+                "Python",
+                "REST APIs"
+            ]
+        }
+    ],
+    "languages": [
+        {
+            "language": "French",
+            "fluency": "Native (C2)"
+        },
+        {
+            "language": "English",
+            "fluency": "Fluent (C2)"
+        },
+        {
+            "language": "German",
+            "fluency": "Intermediate (B1)"
+        }
+    ]
+}
