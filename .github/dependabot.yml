@@ -4,13 +4,19 @@ updates:
     directory: "/"
     schedule:
       interval: "daily"
+    groups:
+      composer:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
 
+  # The root installs the theme as a `file:` dependency, so both lockfiles move together.
   - package-ecosystem: "bun"
-    directory: "/"
+    directories:
+      - "/"
+      - "/theme/jsonresume-theme-developer-ats"
     schedule:
       interval: "daily"
-
-  - package-ecosystem: "bun"
-    directory: "/theme/jsonresume-theme-developer-ats"
-    schedule:
-      interval: "daily"
+    groups:
+      bun:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
