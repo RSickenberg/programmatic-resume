@@ -13,7 +13,7 @@
     "release-it": "latest"
   },
   "dependencies": {
-    "@jsonresume/core": "^0.3.8",
+    "@jsonresume/core": "^0.4.4",
     "jsonresume-theme-developer-ats": "file:theme/jsonresume-theme-developer-ats",
     "playwright": "^1.66.1",
     "react": "^19.3.1",
