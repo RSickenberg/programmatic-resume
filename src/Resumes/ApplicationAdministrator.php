@@ -182,6 +182,7 @@ final class ApplicationAdministrator extends BaseResume
             $this->trans('education.courses.app_security'), // 183
             $this->trans('education.courses.user_instruction'), // 214
             $this->trans('education.courses.scripting'), // 122
+            '...', // More to say
         ];
     }
 

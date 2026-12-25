@@ -204,6 +204,7 @@ final class BackendDev extends BaseResume
              $this->trans('education.courses.sql_databases'), // 105
              $this->trans('education.courses.database_integration'), // 151
              $this->trans('education.courses.app_security'), // 183
+            '...', // More to say
         ];
     }
 

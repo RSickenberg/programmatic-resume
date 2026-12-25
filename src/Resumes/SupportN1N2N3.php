@@ -205,6 +205,7 @@ final class SupportN1N2N3 extends BaseResume
             $this->trans('education.courses.scripting'), // 122
             $this->trans('education.courses.teamwork'), // 213
             $this->trans('education.courses.small_projects'), // 306
+            '...', // More to say
         ];
     }
 }
