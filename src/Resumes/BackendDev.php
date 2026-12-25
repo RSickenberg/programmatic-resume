@@ -121,6 +121,8 @@ final class BackendDev extends BaseResume
                         'Scrum',
                         'Sentry',
                         'Bash',
+                        'LLM',
+                        'Model Context Protocol (MCP)',
                     ]
                 )
             )
@@ -219,21 +221,20 @@ final class BackendDev extends BaseResume
     {
         $builder
             ->addProject(new Project(
+                name: 'Polaris',
+                startDate: '2026-09-26',
+                description: $this->trans('projects.polaris.description'),
+                highlights: [
+                    $this->trans('projects.polaris.highlight_1'),
+                ],
+            ))
+            ->addProject(new Project(
                 name: 'Tesla Companion',
                 startDate: '2018-01-01',
                 endDate: '2023-01-01',
                 description: $this->trans('projects.tesla.description'),
                 highlights: [
                     $this->trans('projects.tesla.highlight_1'),
-                ],
-            ))
-            ->addProject(new Project(
-                name: 'Fort-To-Nite',
-                startDate: '2017-01-01',
-                endDate: '2019-01-01',
-                description: $this->trans('projects.fort_to_nite.description'),
-                highlights: [
-                    $this->trans('projects.fort_to_nite.highlight_1'),
                 ],
             ));
 
