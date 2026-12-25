@@ -18,6 +18,8 @@ update-deps: ## Update Composer and Bun dependencies, at the root and in the the
 	@$(COMPOSER_EXEC) update
 	@echo "==> bun (root)"
 	@$(BUN_EXEC) update
+	@echo "==> playwright browser"
+	@$(BUN_EXEC) x playwright install chromium
 	@echo "==> bun (theme)"
 	@cd theme/jsonresume-theme-developer-ats && $(BUN_EXEC) update
 	@echo "Dependencies updated. Run 'make all' to rebuild the theme and regenerate every CV."
