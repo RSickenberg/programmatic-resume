@@ -175,7 +175,9 @@
                 "Confluence",
                 "Scrum",
                 "Sentry",
-                "Bash"
+                "Bash",
+                "LLM",
+                "Model Context Protocol (MCP)"
             ]
         },
         {
@@ -226,21 +228,20 @@
     ],
     "projects": [
         {
+            "name": "Polaris",
+            "startDate": "2026-09-26",
+            "description": "Application web auto-h\u00e9bergeable qui suit le kilom\u00e9trage d'une Tesla par rapport au forfait de son leasing.",
+            "highlights": [
+                "D\u00e9velopp\u00e9e avec **Symfony**, **PostgreSQL**, **Redis** et **Docker** sur l'**API officielle Tesla Fleet**, elle projette le kilom\u00e9trage en fin de leasing et avertit avant tout d\u00e9passement du forfait."
+            ]
+        },
+        {
             "name": "Tesla Companion",
             "startDate": "2018-01-01",
             "endDate": "2023-01-01",
             "description": "Application **iOS** et **watchOS** payante pour interagir avec les v\u00e9hicules Tesla.",
             "highlights": [
                 "D\u00e9velopp\u00e9 et publi\u00e9 une application commerciale **iOS** et **watchOS** int\u00e9grant les **API Tesla**, atteignant plus de **1 000 utilisateurs actifs quotidiens** et class\u00e9e **5e** de la cat\u00e9gorie Voyages de l'App Store."
-            ]
-        },
-        {
-            "name": "Fort-To-Nite",
-            "startDate": "2017-01-01",
-            "endDate": "2019-01-01",
-            "description": "Wiki **iOS** gratuit d\u00e9di\u00e9 \u00e0 Fortnite avec indications en temps r\u00e9el de la boutique in-game et un backend **Django**.",
-            "highlights": [
-                "Application compagnon Fortnite avec plus de **100 000 t\u00e9l\u00e9chargements**, une note de **4,6 \/ 5.0\u2605 (340+ avis)** et un classement maximal de **19e** dans la cat\u00e9gorie R\u00e9f\u00e9rence de l\u2019App Store."
             ]
         }
     ]

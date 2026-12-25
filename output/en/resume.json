@@ -175,7 +175,9 @@
                 "Confluence",
                 "Scrum",
                 "Sentry",
-                "Bash"
+                "Bash",
+                "LLM",
+                "Model Context Protocol (MCP)"
             ]
         },
         {
@@ -226,21 +228,20 @@
     ],
     "projects": [
         {
+            "name": "Polaris",
+            "startDate": "2026-09-26",
+            "description": "Self-hostable web app that tracks a Tesla's odometer against its lease allowance.",
+            "highlights": [
+                "Built with **Symfony**, **PostgreSQL**, **Redis** and **Docker** on the official **Tesla Fleet API**, projecting mileage at lease end and warning before the allowance is exceeded."
+            ]
+        },
+        {
             "name": "Tesla Companion",
             "startDate": "2018-01-01",
             "endDate": "2023-01-01",
             "description": "Paid **iOS** & **WatchOS** App to work around Tesla cars.",
             "highlights": [
                 "Built and published a commercial **iOS** and **watchOS** application integrating **Tesla APIs** reaching over **1,000 daily active users** and ranking **#5** in the App Store Trips category."
-            ]
-        },
-        {
-            "name": "Fort-To-Nite",
-            "startDate": "2017-01-01",
-            "endDate": "2019-01-01",
-            "description": "Free **iOS** wiki around Fortnite with live in-game shop indications and **Django** back-end.",
-            "highlights": [
-                "Fortnite companion app with **100,000+ downloads**, **4.6\/5.0\u2605 rating (340+ reviews)** and a peak ranking of **#19** in the App Store Reference category."
             ]
         }
     ]
